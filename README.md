@@ -97,6 +97,7 @@ My interests include building scalable applications, designing REST APIs, workin
 | [Forma E-Commerce](https://github.com/khant0re/ecommerce-microservices) | Full-stack e-commerce platform with Java 21, Spring Boot, React, PostgreSQL, Kafka, Redis and Docker |
 | [E-Commerce](https://github.com/khant0re/ecommerce) | PHP e-commerce development project |
 | [Atlas AI Agent](https://github.com/khant0re/ai-agent-platform) | AI analytics platform with FastAPI, MCP, LLM integration and SQL-powered business intelligence |
+| [Shiftlog](https://github.com/khant0re/shiftlog) | SOC incident investigation and shift handover journal · [Live Demo](https://khant0re.github.io/shiftlog/) |
 ---
 
 ## GitHub Statistics
