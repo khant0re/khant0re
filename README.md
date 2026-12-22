@@ -94,8 +94,8 @@ My interests include building scalable applications, designing REST APIs, workin
 
 | Project | Description |
 |---------|-------------|
-| [E-Commerce](https://github.com/khant0re/ecommerce) | E-commerce development project |
-
+| [Forma E-Commerce](https://github.com/khant0re/ecommerce-microservices) | Full-stack e-commerce platform with Java 21, Spring Boot, React, PostgreSQL, Kafka, Redis and Docker |
+| [E-Commerce](https://github.com/khant0re/ecommerce) | PHP e-commerce development project |
 ---
 
 ## GitHub Statistics
