@@ -98,6 +98,7 @@ My interests include building scalable applications, designing REST APIs, workin
 | [E-Commerce](https://github.com/khant0re/ecommerce) | PHP e-commerce development project |
 | [Atlas AI Agent](https://github.com/khant0re/ai-agent-platform) | AI analytics platform with FastAPI, MCP, LLM integration and SQL-powered business intelligence |
 | [Shiftlog](https://github.com/khant0re/shiftlog) | SOC incident investigation and shift handover journal · [Live Demo](https://khant0re.github.io/shiftlog/) |
+| [Document Workflow](https://github.com/khant0re/document-workflow) | Document review platform with multi-stage approvals, version comparison and audit history. Built with Java, Spring Boot, React and TypeScript · [Live Demo](https://khant0re.github.io/document-workflow/) |
 ---
 
 ## GitHub Statistics
