@@ -1,119 +1,34 @@
+# Khantore Dombayev
 
-<div align="center">
+**Software engineer · Almaty, Kazakhstan**
 
-# Hi, I'm Khantore Dombayev 👋
+[LinkedIn](https://www.linkedin.com/in/khantore-dombayev-386834381/) · [Try Shiftlog](https://khant0re.github.io/shiftlog/)
 
-### Software Engineer | Full-Stack Developer | AI & Automation
+I build backend services and tools for analysts. My day job in IT infrastructure and information security shapes what I build, from a journal for handing off open incidents to an AI assistant that shows the data behind its answers.
 
-Building software, integrating AI solutions, and working with secure IT infrastructure.
+## Selected projects
 
-📍 Almaty, Kazakhstan
+### [Shiftlog](https://github.com/khant0re/shiftlog) · SOC shift handover
 
-![Profile Views](https://komarev.com/ghpvc/?username=khant0re&color=0e75b6&style=flat-square)
+What does the next analyst need to know? Explore six simulated incidents in a Russian-language demo. Filter by priority, check which cases are still open and download a handover summary.
 
-</div>
+[Open the live demo →](https://khant0re.github.io/shiftlog/)
 
----
+### [Atlas](https://github.com/khant0re/ai-agent-platform) · AI analytics assistant
 
-## About Me
+Ask which region in Kazakhstan generated the most revenue and inspect the figures behind the answer. Atlas connects a FastAPI app to five read-only tools over MCP. It uses synthetic sales data and runs offline or with an LLM.
 
-I'm a software developer and IT professional with experience across backend and frontend development, databases, IT infrastructure, cybersecurity, and AI-powered automation.
+**Python · FastAPI · MCP · SQLite · Docker**
 
-My interests include building scalable applications, designing REST APIs, working with intelligent agents, and integrating software with real-world business processes.
+### [Forma](https://github.com/khant0re/ecommerce-microservices) · Audio storefront
 
-- Software Engineering & Full-Stack Development
-- AI Agents, LLMs & MCP Integrations
-- DevOps & Infrastructure Automation
-- Cybersecurity & Security Monitoring
-- FinTech & Data Analytics
+Browse audio gear priced in tenge and place a simulated pickup order. The React storefront talks to a Java backend that runs separate catalog, checkout and worker processes. Redis caches the catalog and PostgreSQL stores checkout data.
 
----
+**Java 21 · Spring Boot · React · PostgreSQL · Redis · Kafka**
 
-## Tech Stack
+## More work
 
-### Programming Languages
+- [Banking API](https://github.com/khant0re/banking-api) — a Django REST API for simulated tenge accounts with PostgreSQL and JWT authentication.
+- **Infrastructure and security** — I work with Linux, Active Directory, Wazuh and FortiAnalyzer to monitor systems and investigate incidents.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-
-### Backend Development
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
-
-### Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### AI & Automation
-
-![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge)
-![LLM](https://img.shields.io/badge/Large_Language_Models-171717?style=for-the-badge)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-555555?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Automation-0078D4?style=for-the-badge)
-
-### DevOps & Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### Cybersecurity
-
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)
-![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
-![SIEM](https://img.shields.io/badge/SIEM-1E293B?style=for-the-badge)
-
----
-
-## Current Focus
-
-- Developing full-stack applications and backend services
-- Working with relational databases and REST APIs
-- Integrating AI agents and LLM-powered automation
-- Exploring microservices and distributed systems
-- Working with IT infrastructure and information security
-
----
-
-## Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| [Forma E-Commerce](https://github.com/khant0re/ecommerce-microservices) | Full-stack e-commerce platform with Java 21, Spring Boot, React, PostgreSQL, Kafka, Redis and Docker |
-| [E-Commerce](https://github.com/khant0re/ecommerce) | PHP e-commerce development project |
-| [Atlas AI Agent](https://github.com/khant0re/ai-agent-platform) | AI analytics platform with FastAPI, MCP, LLM integration and SQL-powered business intelligence |
-| [Shiftlog](https://github.com/khant0re/shiftlog) | SOC incident investigation and shift handover journal · [Live Demo](https://khant0re.github.io/shiftlog/) |
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=khant0re&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khant0re&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
----
-
-## Let's Connect
-
-Open to software engineering, AI engineering, DevOps, and technology-related opportunities.
-
-[![GitHub](https://img.shields.io/badge/GitHub-khant0re-181717?style=for-the-badge&logo=github)](https://github.com/khant0re)
+I'm open to backend, full-stack and AI engineering roles. [Get in touch on LinkedIn](https://www.linkedin.com/in/khantore-dombayev-386834381/).
